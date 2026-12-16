@@ -4,7 +4,7 @@ go 1.25.8
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.51.0
-	github.com/aws/aws-sdk-go-v2/config v1.34.0
+	github.com/aws/aws-sdk-go-v2/config v1.34.1
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.1
 	github.com/aws/aws-sdk-go-v2/feature/rds/auth v1.7.18
 	github.com/aws/aws-sdk-go-v2/service/sts v1.57.1
